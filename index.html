@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1121">
+  <meta name="description" content="Portafolio de Abrahan Tuñón, desarrollador full stack en Panamá. Proyectos de desarrollo web, aplicaciones móviles, videojuegos e IoT.">
+  <title>Abrahan Tuñón | Desarrollador Full Stack</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="assets/inter-latin.woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-6 10-8 12-2-2-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7A11.6 11.6 0 0 0 8.33 23.3c.58.1.79-.25.79-.56v-2.22c-3.22.7-3.9-1.37-3.9-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.04 1.77 2.72 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.19-3.11-.12-.29-.52-1.47.11-3.07 0 0 .97-.31 3.19 1.19a11.12 11.12 0 0 1 5.79 0c2.21-1.5 3.18-1.19 3.18-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.43-5.3 5.72.42.36.79 1.07.79 2.15v3.26c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.2"/><path d="M4 21v-1.5A5.5 5.5 0 0 1 9.5 14h5a5.5 5.5 0 0 1 5.5 5.5V21"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5zM5 11v6q7 5 14 0v-6m3-1v6"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 19V6a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v2M3 19l2-7a1 1 0 0 1 1-1h16l-2 8a2 2 0 0 1-2 1H5q-2 0-2-1Z"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="i-languages" viewBox="0 0 24 24"><path d="M2 5h12M8 2v3m3 0Q10 13 3 17m2-9q1 4 6 7m1 6 5-12 5 12m-8-4h6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3h2l2 5-2 2q2 4 6 6l2-2 5 2v3a2 2 0 0 1-2 2C10 21 3 14 3 5a2 2 0 0 1 2-2Z"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4m-4 0h8M9 7l-3 3 3 3m6-6 3 3-3 3"/></symbol>
+    <symbol id="i-mobile" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 5h4m-3 14h2"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 6.5h.1M6 17.5h.1"/></symbol>
+    <symbol id="i-data" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14a8 3 0 0 0 16 0V5M4 12a8 3 0 0 0 16 0"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="m6 8 4 4-4 4m7 0h4"/></symbol>
+    <symbol id="i-game" viewBox="0 0 24 24"><path d="M9 6h6q6-2 7 10c.4 4-2.5 5-5 2l-2-2H9l-2 2c-2.5 3-5.4 2-5-2Q3 4 9 6Zm-4 5h4m-2-2v4m8-1h.1m2.9-2h.1"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 17V5l12-2v12M9 9l12-2"/><ellipse cx="6" cy="17.5" rx="3" ry="2.5"/><ellipse cx="18" cy="15.5" rx="3" ry="2.5"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zM10 22h4m-2-4v-6l-2-2m2 2 2-2"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M4 7h16l1 12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Zm4 2V6a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-shirt" viewBox="0 0 24 24"><path d="m8 3-6 3 2 6 3-1v10h10V11l3 1 2-6-6-3a4 4 0 0 1-8 0Z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><path d="M9 2v20m6-20v20M2 9h20M2 15h20M3 3l3 3M3 6l3-3"/><circle cx="18.5" cy="18.5" r="1.8"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+  </svg>
+  <a class="skip" href="#inicio">Saltar al contenido</a>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="#inicio" aria-label="Abrahan.dev, inicio"><img src="assets/logo.svg" width="39" height="32" alt="">Abrahan<span>.dev</span></a>
+      <button class="toggle" type="button" aria-label="Menú de navegación" aria-controls="navigation" aria-expanded="false">
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+      <nav id="navigation" aria-label="Principal">
+        <a href="#inicio" aria-current="location">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#proyectos">Proyectos</a>
+        <a class="contact-link" href="#contacto"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Contacto</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section id="inicio" class="hero" aria-labelledby="nombre">
+      <div class="scene" aria-hidden="true">
+        <img src="assets/panama.webp" width="1536" height="1024" fetchpriority="high" alt="">
+        <i></i><i></i><i></i>
+      </div>
+      <div class="wrap">
+        <div class="intro">
+          <p class="hello"><span aria-hidden="true">&gt;_</span> Hola, soy</p>
+          <h1 id="nombre">Abrahan Tuñón<span>.</span></h1>
+          <p class="role">Desarrollador Full Stack</p>
+          <p class="bio">Estudiante de Desarrollo y Gestión de Software en la Universidad Tecnológica de Panamá.</p>
+          <div class="actions">
+            <a class="button primary" href="#proyectos">Ver proyectos <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+            <a class="button secondary" href="assets/Abrahan-Tunon-CV.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Descargar CV</a>
+          </div>
+          <div class="meta">
+            <a href="https://github.com/TvAbrahan" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+            <span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Panamá</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap block about" id="sobre-mi" aria-labelledby="perfil">
+      <div>
+        <h2 id="perfil"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg>Sobre mí</h2>
+        <p>Desarrollo <strong>aplicaciones web y móviles</strong>. Me gusta trabajar tanto en la interfaz que ve el usuario como en las API y bases de datos que la hacen funcionar.</p>
+        <p>En mi primer proyecto semestral lideré al equipo de <a href="#legacy">Legacy Eternal</a>. Planifiqué las tareas con mis compañeros y participé en el diseño del videojuego.</p>
+        <p>Me gusta resolver problemas en equipo, aprender nuevos lenguajes y automatizar tareas repetitivas.</p>
+        <div class="languages"><svg class="icon" aria-hidden="true"><use href="#i-languages"/></svg><span>Español <small>Nativo</small></span><span>Inglés <small>Básico</small></span></div>
+      </div>
+      <div class="education">
+        <h3><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg>Formación académica</h3>
+        <ol>
+          <li><span>2024 – 2027 · Tercer año</span>
+            <h4>Universidad Tecnológica de Panamá</h4>
+            <p>Técnico en Ingeniería con especialización en Desarrollo y Gestión de Software</p>
+          </li>
+          <li><span>2020 – 2023</span>
+            <h4>Instituto Académico Panamá</h4>
+            <p>Bachiller en Ciencias</p>
+          </li>
+          <li><span>2018 – 2019</span>
+            <h4>C.E.B.G. San Miguel Arcángel</h4>
+            <p>Primer ciclo</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="skills block" id="habilidades" aria-labelledby="tecnologias">
+      <div class="wrap">
+        <h2 id="tecnologias"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Habilidades técnicas</h2>
+        <div class="skill-grid">
+          <div><svg class="icon" aria-hidden="true"><use href="#i-monitor"/></svg><h3>Frontend</h3><p>HTML, CSS, JavaScript, Vue.js, Tailwind CSS y Bootstrap.</p></div>
+          <div><svg class="icon" aria-hidden="true"><use href="#i-server"/></svg><h3>Backend</h3><p>PHP, Laravel, C#, API REST y Python básico.</p></div>
+          <div><svg class="icon" aria-hidden="true"><use href="#i-mobile"/></svg><h3>Desarrollo móvil</h3><p>React Native y Expo.</p></div>
+          <div><svg class="icon" aria-hidden="true"><use href="#i-data"/></svg><h3>Bases de datos</h3><p>SQL Server, MySQL y SQLite.</p></div>
+          <div><svg class="icon" aria-hidden="true"><use href="#i-terminal"/></svg><h3>Herramientas y sistemas</h3><p>Git, GitHub, Vite, Linux, WSL y Bash básico.</p></div>
+          <div><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg><h3>Otros lenguajes</h3><p>Conocimientos básicos de Java y C++.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap block" id="proyectos" aria-labelledby="seleccion">
+      <div class="project-heading">
+        <h2 id="seleccion"><svg class="icon" aria-hidden="true"><use href="#i-folder"/></svg>Proyectos</h2>
+        <div class="filters" role="group" aria-label="Filtrar proyectos" hidden>
+          <button type="button" data-filter="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button type="button" data-filter="movil" aria-pressed="false">Móvil</button>
+          <button type="button" data-filter="juegos" aria-pressed="false">Juegos</button>
+          <button type="button" data-filter="iot" aria-pressed="false">IoT</button>
+        </div>
+      </div>
+      <p class="sr" aria-live="polite" id="resultados"></p>
+      <div class="projects">
+        <article id="legacy" data-category="juegos">
+          <img class="cover" src="assets/legacy-eternal.webp" width="1774" height="887" loading="lazy" alt="Ilustración conceptual de un aventurero frente a un castillo">
+          <div class="featured"><svg class="icon" aria-hidden="true"><use href="#i-game"/></svg>Proyecto destacado</div>
+          <h3>Legacy Eternal</h3>
+          <p>Juego de rol creado en RPG Maker sin escribir código. Lideré al equipo y participé en el diseño y la construcción del juego.</p>
+          <ul><li>RPG Maker</li><li>Liderazgo</li></ul>
+          <div class="links">
+            <a href="https://marketplace1utp.notion.site/Legacy-Eternal-13eeef5507a9804fade5f46feeb53fd2" target="_blank" rel="noopener noreferrer" aria-label="Documentación de Legacy Eternal">Ver documentación <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </div>
+        </article>
+        <article data-category="movil juegos">
+          <div class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-mobile"/></svg></div>
+          <h3>Aventura Kids</h3>
+          <p>Seis minijuegos de vehículos para practicar memoria, colores y conteo. Guarda el progreso en el dispositivo.</p>
+          <ul><li>React Native</li><li>Expo</li><li>SQLite</li></ul>
+          <div class="links">
+            <a href="https://github.com/TvAbrahan/JuegoSoftwareVI" target="_blank" rel="noopener noreferrer" aria-label="Repositorio de Aventura Kids">Ver repositorio <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </div>
+        </article>
+        <article data-category="web">
+          <div class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg></div>
+          <h3>Tienda digital</h3>
+          <p>Catálogo conectado a una API. El carrito calcula el total y prepara el pedido para enviarlo por WhatsApp.</p>
+          <ul><li>Vue.js</li><li>Pinia</li><li>API REST</li></ul>
+          <div class="links">
+            <a href="https://github.com/TvAbrahan/web_productos" target="_blank" rel="noopener noreferrer" aria-label="Repositorio de Tienda digital">Ver repositorio <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </div>
+        </article>
+        <article data-category="web">
+          <div class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-music"/></svg></div>
+          <h3>Rokola RitmoPTY</h3>
+          <p>Plataforma de música panameña para escuchar canciones, descubrir artistas y comprar entradas a eventos. Proyecto en equipo.</p>
+          <ul><li>PHP</li><li>MySQL</li></ul>
+          <div class="links">
+            <a href="https://github.com/JoeAaron09/Proyecto-Final-DS-VII---Plataforma-Musical-PTY" target="_blank" rel="noopener noreferrer" aria-label="Repositorio de Rokola RitmoPTY">Ver repositorio <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </div>
+        </article>
+        <article data-category="iot">
+          <div class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-bulb"/></svg></div>
+          <h3>SLS Smart Lighting</h3>
+          <p>Sistema de iluminación doméstica que usa sensores de presencia, distancia y luz para controlar las luces.</p>
+          <ul><li>Python</li><li>ESP32</li><li>IoT</li></ul>
+          <div class="links">
+            <a href="https://github.com/JorgeS194/sls-smart-lighting" target="_blank" rel="noopener noreferrer" aria-label="Repositorio de SLS Smart Lighting">Ver repositorio <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </div>
+        </article>
+        <article data-category="web">
+          <div class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-shirt"/></svg></div>
+          <h3>Vinted</h3>
+          <p>Recreación de la interfaz de Vinted para practicar la construcción de un catálogo con componentes de Vue.</p>
+          <ul><li>Vue.js</li><li>JavaScript</li></ul>
+          <div class="links">
+            <a href="https://github.com/TvAbrahan/tvabrahan.github.io" target="_blank" rel="noopener noreferrer" aria-label="Repositorio de Vinted">Ver repositorio <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+            <a href="https://tvabrahan.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Demo de Vinted">Ver demo <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </div>
+        </article>
+        <article data-category="juegos">
+          <div class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></div>
+          <h3>Tic Tac Toe</h3>
+          <p>Tres en raya para dos jugadores. Un servidor propio conecta las partidas en red local o por internet.</p>
+          <ul><li>Python</li><li>LAN / WAN</li></ul>
+          <div class="links">
+            <a href="https://github.com/TvAbrahan/tictactoe" target="_blank" rel="noopener noreferrer" aria-label="Repositorio de Tic Tac Toe">Ver repositorio <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </div>
+        </article>
+        <article data-category="web">
+          <div class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-monitor"/></svg></div>
+          <h3>Lenguajes y Paradigmas</h3>
+          <p>Sitio educativo con ejemplos de paradigmas de programación, lenguajes y recursos de estudio.</p>
+          <ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="links">
+            <a href="https://github.com/TvAbrahan/-sitio_lenguajes_paradigma-" target="_blank" rel="noopener noreferrer" aria-label="Repositorio de Lenguajes y Paradigmas">Ver repositorio <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </div>
+        </article>
+      </div>
+      <a class="more" href="https://github.com/TvAbrahan?tab=repositories" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Más proyectos en GitHub <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+    </section>
+
+    <section class="contact block" id="contacto" aria-labelledby="contactar">
+      <div class="wrap">
+        <div>
+          <h2 id="contactar"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Contacto</h2>
+          <p>¿Tienes un proyecto en mente? Escríbeme.</p>
+          <span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Las Mañanitas, Panamá</span>
+        </div>
+        <div class="contact-list">
+          <a href="mailto:abrahantunon0815@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>abrahantunon0815@gmail.com</a>
+          <a href="tel:+50767118683"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>+507 6711-8683</a>
+          <a href="https://github.com/TvAbrahan" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>TvAbrahan <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 Abrahan Tuñón</span>
+    <a href="#inicio">Volver arriba <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+  </footer>
+</body>
+</html>
